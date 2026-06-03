@@ -1,0 +1,75 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* HEADER */
+header{
+    background-color: #005f77;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* NAVIGASI */
+nav{
+    background-color: #00a2c6;
+    padding: 15px;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+/* KONTEN */
+.container{
+    display: flex;
+    margin: 20px;
+}
+
+main{
+    width: 70%;
+    background-color: white;
+    padding: 20px;
+}
+
+aside{
+    width: 30%;
+    background-color: white;
+    padding: 20px;
+    margin-left: 10px;
+}
+
+article p{
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+/* BUTTON */
+button{
+    margin-top: 10px;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+/* FOOTER */
+footer{
+    background-color: #005f77;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
